@@ -1,6 +1,15 @@
 {
-    "category": [
+    "categories": [
+        "product",
+        "item",
+        "p",
+        "dp",
+        "brands",
+        "offers",
         "tshirts",
-        "shirts"
+        "t-shirts",
+        "shirts",
+        "men-tshirts",
+        "women-tshirts"
     ]
 }

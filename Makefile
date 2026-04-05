@@ -1,11 +1,16 @@
+APP=groblin
+
 build:
-	@go build -o bin/groblin.exe cmd/groblin/main.go
+	@go build -o bin/$(APP).exe cmd/$(APP)/main.go
 
 dev:
-	@go run cmd/groblin/main.go $(ARGS)
+	@go run cmd/$(APP)/main.go $(ARGS)
 
-start:
-	@./bin/groblin
+run:
+	@./bin/$(APP)
 
 clean:
 	@go clean -cache -modcache
+
+benchmark:
+	@cd cmd/$(APP) && go test -bench=. -benchmem -benchtime=10s ./...
